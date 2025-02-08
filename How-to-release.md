@@ -15,6 +15,7 @@
  * STAGING_DESC=org.glassfish.hk2:hk2 
  * DRY_RUN=false (checkbox not checked)
 6. Create a release in Github based on the release tag created in step 1: https://github.com/eclipse-ee4j/glassfish-hk2/releases
+7. Increase the SNAPSHOT version in the master branch (manually by a PR)
 
 ## Cancelling a started release
 
